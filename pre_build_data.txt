@@ -1,0 +1,112 @@
+{
+"input_location": {
+"latitude": "23.091296",
+"longitude": "72.66003",
+"radius_km": 10
+},
+"district_collector_offices": [
+{
+"Name": "Collector and District Magistrates Office",
+"Address": "beside Hiloni Business Centre, Kapdi Vas, Makarpura, Naroda, Ahmedabad, Gujarat 382330",
+"Latitude": "Not Available",
+"Longitude": "Not Available",
+"Distance from input coordinates (km)": 2.5,
+"Contact Number": "Not Available",
+"Source": "Google Maps"
+}
+],
+"gram_panchayats": [
+{
+"Name": "Nana Chiloda Gram Panchayat Office",
+"Address": "Nana Chiloda Gam Rd, Nana Chiloda Gam, Kotarpur, Ahmedabad, Gujarat 382330",
+"Latitude": "Not Available",
+"Longitude": "Not Available",
+"Distance from input coordinates (km)": 0.8,
+"Contact Number": "Not Available",
+"Source": "Google Maps"
+}
+],
+"sarpanchs": [],
+"talatis": [],
+"csc_centres": [
+{
+"Name": "Rajiv CSC centre",
+"Address": "75 sanjaynagar, ITI Rd, Naroda, Ahmedabad, Gujarat 382340",
+"Latitude": "Not Available",
+"Longitude": "Not Available",
+"Distance from input coordinates (km)": 3.0,
+"Contact Number": "+91 96017 82558",
+"Source": "Google Maps"
+}
+],
+"schools": [],
+"colleges": [],
+"hospitals": [
+{
+"Name": "Maharshi Multispeciality Hospital",
+"Address": "2nd - 3 rd Floor, B Block, Shreeji Avenue, Nana Chiloda, Ahmedabad, Gujarat 382330",
+"Latitude": "Not Available",
+"Longitude": "Not Available",
+"Distance from input coordinates (km)": 1.0,
+"Contact Number": "+91 79905 86172",
+"Source": "Google Maps"
+}
+],
+"phcs": [],
+"police_stations": [
+{
+"Name": "Noble Nagar Police Station",
+"Address": "Nana Chiloda Road, Opposite Water Works, Noble Nagar, Ahmedabad, Gujarat 382340",
+"Latitude": "Not Available",
+"Longitude": "Not Available",
+"Distance from input coordinates (km)": 1.5,
+"Contact Number": "Not Available",
+"Source": "Google Maps"
+}
+],
+"ngos": [],
+"labour_chowks": [],
+"worker_clusters": [],
+"media": [],
+"reporters": [],
+"influencers": [],
+"volunteers": [],
+"accommodations": [
+{
+"Name": "Hotel Lincoln inn",
+"Address": "1st Floor, Devarshi Shine, Nana Chiloda Circle, Ahmedabad, Gujarat 382330",
+"Latitude": "Not Available",
+"Longitude": "Not Available",
+"Distance from input coordinates (km)": 1.0,
+"Contact Number": "+91 70417 31100",
+"Source": "Google Maps"
+}
+],
+"medical_support": [],
+"local_sponsors": [],
+"government_offices": [],
+"banks": [
+{
+"Name": "CANARA BANK",
+"Address": "SHOP NO.1-4, GROUND FLOOR, KAILASH REJOICE, Nana Chiloda, Ahmedabad, Gujarat 382330",
+"Latitude": "Not Available",
+"Longitude": "Not Available",
+"Distance from input coordinates (km)": 1.0,
+"Contact Number": "+91 1800 1030",
+"Source": "Google Maps"
+}
+],
+"bus_stops": [
+{
+"Name": "Nana Chiloda",
+"Address": "Nana Chiloda Gam, Kotarpur, Ahmedabad, Gujarat 382330, India",
+"Latitude": "Not Available",
+"Longitude": "Not Available",
+"Distance from input coordinates (km)": 1.0,
+"Contact Number": "Not Available",
+"Source": "Google Maps"
+}
+],
+"railway_stations": [],
+"other_nearby_places": []
+}
