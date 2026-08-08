@@ -1,0 +1,3330 @@
+{
+  "meta": {
+    "source": "WalkforDignity.xlsx",
+    "sheet": "Location Mapping Master",
+    "generatedAt": "2026-08-02T12:51:31Z",
+    "targetScale": 1095,
+    "totalPoints": 93,
+    "withCoordinates": 92,
+    "geocoded": 91,
+    "needsGeocoding": 1
+  },
+  "points": [
+    {
+      "id": 1,
+      "day": 1,
+      "date": "31-12-2026",
+      "location": {
+        "lat": 23.091130512895653,
+        "lng": 72.66034067943635,
+        "geocoded": false,
+        "geocoder": null,
+        "query": null
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 1,
+          "date": "31-12-2026",
+          "state": "Gujarat",
+          "district": "Ahmedabad",
+          "taluka": "Ahmedabad",
+          "startPoint": "Naroda",
+          "endPoint": "Hathijan",
+          "km": 15,
+          "restPoint1": "Kathwada",
+          "restPoint2": "Vinzol",
+          "nightHalt": "Hathijan",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {
+          "sarpanchName": "Recommeded Athority",
+          "talatiName": "Singning Athority"
+        },
+        "facilitiesSupport": {
+          "cscCentreName": "Application Facilation Person",
+          "schoolName": "Person Resorce",
+          "principalName": "Resource Person",
+          "hospitalName": "Verification - Health -"
+        },
+        "communityLocal": {
+          "workerClusterType": "Farmer , FACTOR WORKER , Streed vender"
+        },
+        "prMedia": {
+          "reporterName": "Awareness"
+        },
+        "logistics": {}
+      }
+    },
+    {
+      "id": 2,
+      "day": 2,
+      "date": "31-12-2027",
+      "location": {
+        "lat": 22.8953959,
+        "lng": 72.6771064,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Bareja, Ahmedabad, Daskroi, Gujarat, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 2,
+          "date": "31-12-2027",
+          "state": "Gujarat",
+          "district": "Ahmedabad",
+          "taluka": "Daskroi",
+          "startPoint": "Hathijan",
+          "endPoint": "Bareja",
+          "km": 14,
+          "restPoint1": "Aslali",
+          "restPoint2": "Laxmipura",
+          "nightHalt": "Bareja",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Garment"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 3,
+      "day": 3,
+      "date": "31-12-2028",
+      "location": {
+        "lat": 22.7213179,
+        "lng": 72.6792881,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Kheda, Kheda, Matar, Gujarat, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 3,
+          "date": "31-12-2028",
+          "state": "Gujarat",
+          "district": "Kheda",
+          "taluka": "Matar",
+          "startPoint": "Bareja",
+          "endPoint": "Kheda",
+          "km": 15,
+          "restPoint1": "Kanera",
+          "restPoint2": "Matar",
+          "nightHalt": "Kheda",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Salt Farmer"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 4,
+      "day": 4,
+      "date": "31-12-2029",
+      "location": {
+        "lat": 22.6895535,
+        "lng": 72.8713603,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Nadiad, Kheda, Nadiad, Gujarat, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 4,
+          "date": "31-12-2029",
+          "state": "Gujarat",
+          "district": "Kheda",
+          "taluka": "Nadiad",
+          "startPoint": "Kheda",
+          "endPoint": "Nadiad",
+          "km": 12,
+          "restPoint1": "Uttarsanda",
+          "restPoint2": "Dabhan",
+          "nightHalt": "Nadiad",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {},
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 5,
+      "day": 5,
+      "date": "31-12-2030",
+      "location": {
+        "lat": 22.6895535,
+        "lng": 72.8713603,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Nadiad, Kheda, Nadiad, Gujarat, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 5,
+          "date": "31-12-2030",
+          "state": "Gujarat",
+          "district": "Kheda",
+          "taluka": "Nadiad",
+          "startPoint": "Nadiad",
+          "endPoint": "Nadiad",
+          "restPoint1": "-",
+          "restPoint2": "-",
+          "nightHalt": "Nadiad",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {},
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 6,
+      "day": 6,
+      "date": "31-12-2031",
+      "location": {
+        "lat": 22.4739858,
+        "lng": 72.7361779,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Anand, Anand, Anand, Gujarat, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 6,
+          "date": "31-12-2031",
+          "state": "Gujarat",
+          "district": "Anand",
+          "taluka": "Anand",
+          "startPoint": "Nadiad",
+          "endPoint": "Anand",
+          "km": 15,
+          "restPoint1": "Uttarsanda",
+          "restPoint2": "Mogri",
+          "nightHalt": "Anand",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {},
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 7,
+      "day": 7,
+      "date": "31-12-2032",
+      "location": {
+        "lat": 22.541545,
+        "lng": 72.9048945,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Karamsad, Anand, Anand, Gujarat, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 7,
+          "date": "31-12-2032",
+          "state": "Gujarat",
+          "district": "Anand",
+          "taluka": "Anand",
+          "startPoint": "Anand",
+          "endPoint": "Karamsad",
+          "km": 8,
+          "restPoint1": "Vallabh Vidyanagar",
+          "restPoint2": "-",
+          "nightHalt": "Karamsad",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {},
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 8,
+      "day": 8,
+      "date": "31-12-2033",
+      "location": {
+        "lat": 22.4528694,
+        "lng": 73.0606454,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Vasad, Anand, Anand, Gujarat, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 8,
+          "date": "31-12-2033",
+          "state": "Gujarat",
+          "district": "Anand",
+          "taluka": "Anand",
+          "startPoint": "Karamsad",
+          "endPoint": "Vasad",
+          "km": 15,
+          "restPoint1": "Anand Rural",
+          "restPoint2": "Bhalej",
+          "nightHalt": "Vasad",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {},
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 9,
+      "day": 9,
+      "date": "31-12-2034",
+      "location": {
+        "lat": 22.2973142,
+        "lng": 73.1942567,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Bajwa, Vadodara, Vadodara, Gujarat, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 9,
+          "date": "31-12-2034",
+          "state": "Gujarat",
+          "district": "Vadodara",
+          "taluka": "Vadodara",
+          "startPoint": "Vasad",
+          "endPoint": "Bajwa",
+          "km": 15,
+          "restPoint1": "Ranoli",
+          "restPoint2": "Dashrath",
+          "nightHalt": "Bajwa",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {},
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 10,
+      "day": 10,
+      "date": "31-12-2035",
+      "location": {
+        "lat": 22.2973142,
+        "lng": 73.1942567,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Vadodara, Vadodara, Vadodara, Gujarat, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 10,
+          "date": "31-12-2035",
+          "state": "Gujarat",
+          "district": "Vadodara",
+          "taluka": "Vadodara",
+          "startPoint": "Bajwa",
+          "endPoint": "Vadodara",
+          "km": 10,
+          "restPoint1": "Sama",
+          "restPoint2": "Karelibaug",
+          "nightHalt": "Vadodara",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {},
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 11,
+      "day": 11,
+      "date": null,
+      "location": {
+        "lat": null,
+        "lng": null,
+        "geocoded": false,
+        "geocoder": null,
+        "query": null
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 11
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {},
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 12,
+      "day": 12,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 16.5076521,
+        "lng": 74.2211222,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Vhanali, Maharashtra, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 12,
+          "date": "26-07-2026",
+          "state": "Maharashtra",
+          "endPoint": "Vhanali"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {},
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 13,
+      "day": 13,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 15.8339596,
+        "lng": 74.5159352,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Saundalga, Belagavi, Chikodi, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 13,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Belagavi",
+          "taluka": "Chikodi",
+          "startPoint": "Vhanali",
+          "endPoint": "Saundalga",
+          "km": 19.8,
+          "restPoint1": "Jay Bhavani Chinese Centre Mhakave 09561281215 Shendur - Mhakave Rd, Mhakave, Maharashtra 416216",
+          "restPoint2": "GADAGE ENTERPRISES Grocery store 08618175463 Shop No.03 Near Main Road, 1st Lane, Dakshata Nagar, Kurli, Karnataka 591241",
+          "nightHalt": "New English School, Soundalga Saundalga, Karnataka 591241",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Agriculture"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 14,
+      "day": 14,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 16.3205911,
+        "lng": 74.427637,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Kanagala, Belagavi (Belgaum), Hukkeri (Hukeri), Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 14,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Belagavi (Belgaum)",
+          "taluka": "Hukkeri (Hukeri)",
+          "startPoint": "Saundalga",
+          "endPoint": "Kanagala",
+          "km": 20.6,
+          "restPoint1": "HOTEL SARTHAK GARDEN PURE VEG & LAWNS",
+          "restPoint2": "AMAR Only Veg",
+          "nightHalt": "KES school Kangala Kanagala, Karnataka 591225",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Agriculture"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 15,
+      "day": 15,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 16.2198806,
+        "lng": 74.5239387,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Hebbal, Belagavi (Belgaum), Hukkeri (Hukeri), Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 15,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Belagavi (Belgaum)",
+          "taluka": "Hukkeri (Hukeri)",
+          "startPoint": "Kanagala",
+          "endPoint": "Hebbal",
+          "km": 16.3,
+          "restPoint1": "Hotel Anand Solapur gate",
+          "restPoint2": "Pooja Dhabha for rent",
+          "nightHalt": "Government Primary School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Manufacturing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 16,
+      "day": 16,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 15.742129,
+        "lng": 74.984258,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Sutagatti, Belagavi (Belgaum), Saundatti (Parasgad), Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 16,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Belagavi (Belgaum)",
+          "taluka": "Saundatti (Parasgad)",
+          "startPoint": "Hebbal",
+          "endPoint": "Sutagatti",
+          "km": 19.8,
+          "restPoint1": "Purohit Rajasthani dhaba (Purohit ji) Pure veg",
+          "restPoint2": "BHAVANI DHABA",
+          "nightHalt": "Government high school Sutagatti",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Manufacturing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 17,
+      "day": 17,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 15.8572666,
+        "lng": 74.5069343,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Kakati, Belagavi (Belgaum), Belagavi (Belgaum), Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 17,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Belagavi (Belgaum)",
+          "taluka": "Belagavi (Belgaum)",
+          "startPoint": "Sutagatti",
+          "endPoint": "Kakati",
+          "km": 16.6,
+          "restPoint1": "Siddheshwar Dhaba",
+          "restPoint2": "Hotel Rajpurohit deluxe lodging",
+          "nightHalt": "St.John's English Medium High School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Agriculture"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 18,
+      "day": 18,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 15.7984439,
+        "lng": 74.4820779,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Machhe, Belagavi (Belgaum), Belagavi (Belgaum), Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 18,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Belagavi (Belgaum)",
+          "taluka": "Belagavi (Belgaum)",
+          "startPoint": "Kakati",
+          "endPoint": "Machhe",
+          "km": 18.2,
+          "restPoint1": "McDonald's - Nehru nagar",
+          "restPoint2": "Saffron Vegetarian Cuisine",
+          "nightHalt": "Star kids English medium school",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "SEVAK",
+          "ngoMobile": "9448193220",
+          "workerClusterType": "Manufacturing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 19,
+      "day": 19,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 15.6451103,
+        "lng": 74.5035606,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Khanapura, Belagavi (Belgaum), Khanapur, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 19,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Belagavi (Belgaum)",
+          "taluka": "Khanapur",
+          "startPoint": "Machhe",
+          "endPoint": "Khanapura",
+          "km": 18.6,
+          "restPoint1": "The Hut Pot",
+          "restPoint2": "HOTEL SWAYAMBHU PRASANNA",
+          "nightHalt": "Sarvodaya Vidyalaya English Medium High School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Forestry"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 20,
+      "day": 20,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 15.5437511,
+        "lng": 74.4803525,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Gunji, Belagavi (Belgaum), Khanapur, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 20,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Belagavi (Belgaum)",
+          "taluka": "Khanapur",
+          "startPoint": "Khanapura",
+          "endPoint": "Gunji",
+          "km": 15.1,
+          "restPoint1": "Hotel Sairat Honakal",
+          "nightHalt": "Government High School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Agriculture"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 21,
+      "day": 21,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 15.6451103,
+        "lng": 74.5035606,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Ramnagar, Belagavi (Belgaum), Khanapur, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 21,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Belagavi (Belgaum)",
+          "taluka": "Khanapur",
+          "startPoint": "Gunji",
+          "endPoint": "Ramnagar",
+          "km": 14.7,
+          "restPoint1": "Hotel Bhagirathi Bhojanalaya Diversion (a little walk on the side for rest and food)",
+          "nightHalt": "Ramanagara Govt High School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Manufacturing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 22,
+      "day": 22,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 15.448667,
+        "lng": 74.4024105,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Tinai Ghat, Uttara Kannada, Supa (Joida/Supa), Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 22,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Uttara Kannada",
+          "taluka": "Supa (Joida/Supa)",
+          "startPoint": "Ramnagar",
+          "endPoint": "Tinai Ghat",
+          "km": 10.9,
+          "restPoint1": "Jayashri family restaurant",
+          "nightHalt": "Government high school tinaighat",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Forestry"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 23,
+      "day": 23,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 15.4360333,
+        "lng": 74.3101741,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Anmod, Uttara Kannada, Supa (Joida/Supa), Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 23,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Uttara Kannada",
+          "taluka": "Supa (Joida/Supa)",
+          "startPoint": "Tinai Ghat",
+          "endPoint": "Anmod",
+          "km": 11.6,
+          "restPoint1": "Kaka Hotel(Jalkatti)",
+          "nightHalt": "GOVERNMENT HIGH SCHOOL, ANMOD",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Forestry"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 24,
+      "day": 24,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 15.3756919,
+        "lng": 74.2271041,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Mollem, South Goa, Dharbandora, Goa, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 24,
+          "date": "26-07-2026",
+          "state": "Goa",
+          "district": "South Goa",
+          "taluka": "Dharbandora",
+          "startPoint": "Anmod",
+          "endPoint": "Mollem",
+          "km": 20.7,
+          "restPoint1": "KANTARA Family Restaurant",
+          "restPoint2": "Socials by bablos",
+          "nightHalt": "Government primary school mollem",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Mining"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 25,
+      "day": 25,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 15.4194696,
+        "lng": 74.082055,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Tisk Usgao, Tisca, Tisca, Goa, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 25,
+          "date": "26-07-2026",
+          "state": "Goa",
+          "district": "Tisca",
+          "taluka": "Tisca",
+          "startPoint": "Mollem",
+          "endPoint": "Tisk Usgao",
+          "km": 18.1,
+          "restPoint1": "Haryana Punjabi Family Dhaba",
+          "restPoint2": "Hotel Shantadurga",
+          "nightHalt": "Government High School, Usgaon",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Mining"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 26,
+      "day": 26,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 15.2559657,
+        "lng": 73.9881845,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Camurlim, South Goa, Salcete, Goa, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 26,
+          "date": "26-07-2026",
+          "state": "Goa",
+          "district": "South Goa",
+          "taluka": "Salcete",
+          "startPoint": "Tisk Usgao",
+          "endPoint": "Camurlim",
+          "km": 19,
+          "restPoint1": "Royal Garden",
+          "restPoint2": "Pastry Palace Borim",
+          "nightHalt": "Angels Primary School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Construction"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 27,
+      "day": 27,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 15.2559657,
+        "lng": 73.9881845,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Panzorconi, South Goa, Salcete, Goa, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 27,
+          "date": "26-07-2026",
+          "state": "Goa",
+          "district": "South Goa",
+          "taluka": "Salcete",
+          "startPoint": "Camorlim",
+          "endPoint": "Panzorconi",
+          "km": 16.2,
+          "restPoint1": "Hot Bite Restaurant",
+          "restPoint2": "Navratna Udpi Hotel",
+          "nightHalt": "govt. pri-school panzorconi",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Agriculture"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 28,
+      "day": 28,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 15.2050613,
+        "lng": 74.0743083,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Bendode, South Goa (or Kushavati), Quepem, Goa, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 28,
+          "date": "26-07-2026",
+          "state": "Goa",
+          "district": "South Goa (or Kushavati)",
+          "taluka": "Quepem",
+          "startPoint": "Panzorconi",
+          "endPoint": "Bendode",
+          "km": 11.3,
+          "restPoint1": "Valley View",
+          "restPoint2": "Ashirwad seafood family restaurant & bar",
+          "nightHalt": "Government Primary & Middle School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Agriculture"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 29,
+      "day": 29,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 15.0086697,
+        "lng": 74.1310543,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Canacona, South Goa (or Kushavati), Canacona, Goa, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 29,
+          "date": "26-07-2026",
+          "state": "Goa",
+          "district": "South Goa (or Kushavati)",
+          "taluka": "Canacona",
+          "startPoint": "Bendode",
+          "endPoint": "Canacona",
+          "km": 17.7,
+          "restPoint1": "Gokarsh restaurant",
+          "restPoint2": "UDUPPI KARMALGHAT FAMILY RESTAURANT",
+          "nightHalt": "Shree Katyayani Baneshwar Vidyalaya",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {
+          "schoolName": "Mallikarjun School",
+          "principalName": "Mr. Virendra Singh",
+          "principalMobile": "8171345653 mallikarjun.dharchula@gmail.com",
+          "hospitalName": "Victor Hospital's Canacona Clinic Community Health Centre (CHC)",
+          "hospitalContact": "8326728888",
+          "policeStation": "Police Station, Canacona",
+          "policeContact": "0832-2633357 0832-2633357 Mobile: 7875756047"
+        },
+        "communityLocal": {
+          "workerClusterType": "fishing boat crews, auctioneers, and migrant deckhands contract labourers, assembly operators, and unit helpers rural tribal women who have transitioned from subsistence farming into structured micro-entrepreneurs Tourism workers, beach shack staff, fishermen, taxi operators, homestay operators, daily wage labourers"
+        },
+        "prMedia": {
+          "influencerName": "IG:"
+        },
+        "logistics": {
+          "medicalSupport": "108 Ambulance Service CHC Canacona, 108 Ambulance Service"
+        }
+      }
+    },
+    {
+      "id": 30,
+      "day": 30,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 14.9080475,
+        "lng": 74.0821638,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Polem Beach, Canacona, Goa, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 30,
+          "date": "26-07-2026",
+          "state": "Goa",
+          "district": "southern sub-district",
+          "taluka": "Canacona",
+          "startPoint": "Canacona",
+          "endPoint": "Polem Beach",
+          "km": 12.8,
+          "restPoint1": "Bobby Fast Food Truck, Mashem",
+          "nightHalt": "Poleam Beach",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {
+          "sarpanchName": "CEO, Zilla Panchayat: Dr. Dileesh Sasi, IAS Not Applicable (Zilla Panchayat has no Sarpanch)",
+          "sarpanchMobile": "08382-226560",
+          "gramPanchayatName": "Zilla Panchayat",
+          "panchayatAddress": "Zilla Panchayat, Uttara Kannada, M.G. Road, Karwar – 581301"
+        },
+        "facilitiesSupport": {
+          "cscCentreName": "CSC Aadhaar Demographic Update Center, KSRTC Bus Stand Complex, Karwar",
+          "schoolName": "Hindu High School",
+          "principalName": "Shri Arun Rane",
+          "principalMobile": "08382-226410",
+          "hospitalName": "District Hospital KARWAR",
+          "hospitalContact": "08382-226731 dsukannada@gmail.com",
+          "policeStation": "Karwar Town Police Station",
+          "policeContact": "8382 226333"
+        },
+        "communityLocal": {
+          "localNgo": "Jan Shikshan Sansthan Karwar, Karnataka",
+          "ngoMobile": "91-9448233948 or +91-8382-223697, or via email at jsskwr@yahoo.com",
+          "workerClusterType": "Port workers, fishing community, construction labour, tourism & hospitality staff, naval support services, daily wage workers Construction labour, painters, masons, electricians, plumbers, helpers, loading/unloading workers"
+        },
+        "prMedia": {
+          "localMediaName": "Karavali Munjavu ( 083822 25222) / Karwar Mirror / Prajavani"
+        },
+        "logistics": {
+          "volunteerLead": "Samuel Lopes",
+          "medicalSupport": "District Hospital, KIMS Karwar, 108 Ambulance"
+        }
+      }
+    },
+    {
+      "id": 31,
+      "day": 31,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 14.812189,
+        "lng": 74.1323413,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Karwar, Karwar, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 31,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Canacona sub-district of South Goa",
+          "taluka": "Karwar",
+          "startPoint": "Polem Beach",
+          "endPoint": "Karwar",
+          "km": 14.6,
+          "restPoint1": "Hotel Ruchi Ghar Veg and Non Veg Resturant",
+          "restPoint2": "Ganesh Enterprises saikatta corss, Kodibag, Karwar, Karnataka 581303",
+          "nightHalt": "Karwar",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {
+          "schoolName": "Government High School Chittakula"
+        },
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 32,
+      "day": 32,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 14.812189,
+        "lng": 74.1323413,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Mudga, Uttara Kannada (North Kannada), Karwar, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 32,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Uttara Kannada (North Kannada)",
+          "taluka": "Karwar",
+          "startPoint": "Karwar",
+          "endPoint": "Mudga",
+          "km": 19.1,
+          "restPoint1": "INHS Patanjali",
+          "restPoint2": "Hotel riyansh",
+          "nightHalt": "Government High School Chittakula",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {
+          "talatiName": "Sri Chikappa Naik.",
+          "talatiMobile": "Office Phone: +91-8388-230243Email: tah.ankola@gmail.com",
+          "gramPanchayatName": "Ankola Taluka Panchayat Taluk Executive Officer: Ramu Gunagi",
+          "panchayatAddress": "Taluk Office Location: Main Road, Ankola (for the main Town Panchayat)"
+        },
+        "facilitiesSupport": {
+          "cscCentreName": "Vanasiri A Ajjikatta Ankola Ankola S.O Pincode 581314",
+          "cscOperatorName": "Arun Kumar",
+          "schoolName": "Nirmala Hridaya English Medium School"
+        },
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 33,
+      "day": 33,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 14.6453588,
+        "lng": 74.3319253,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Ankola, Uttara Kannada (North Kannada), Ankola, karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 33,
+          "date": "26-07-2026",
+          "state": "karnataka",
+          "district": "Uttara Kannada (North Kannada)",
+          "taluka": "Ankola",
+          "startPoint": "Mudga",
+          "endPoint": "Ankola",
+          "km": 17.6,
+          "restPoint1": "Hotel Rayanna",
+          "restPoint2": "Bhavikeri School No.2",
+          "nightHalt": "Jai Hind madam EnglishHighSchool Ankola. Shri Dwarkanath Vidyamandir",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {
+          "gramPanchayatName": "Yettinbail/Gerusoppa Gram Panchayat"
+        },
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Agriculture"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 34,
+      "day": 34,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 14.288497,
+        "lng": 74.4414671,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Basti Keri, Uttara Kannada (North Kannada), Honnavar, karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 34,
+          "date": "26-07-2026",
+          "state": "karnataka",
+          "district": "Uttara Kannada (North Kannada)",
+          "taluka": "Honnavar",
+          "startPoint": "Ankola",
+          "endPoint": "Basti Keri",
+          "km": 16.9,
+          "restPoint1": "Shetty Hotel",
+          "restPoint2": "Rajasthani Dhaba",
+          "nightHalt": "Secondary High School, Hiregutti Primary School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 35,
+      "day": 35,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 14.4271622,
+        "lng": 74.4117058,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Kumta, Uttara Kannada (North Kannada), Kumta, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 35,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Uttara Kannada (North Kannada)",
+          "taluka": "Kumta",
+          "startPoint": "Basti Keri",
+          "endPoint": "Kumta",
+          "km": 20.6,
+          "restPoint1": "Hotel Welcome",
+          "restPoint2": "TARA ENTERPRISES DIVGI",
+          "nightHalt": "BGS central school Kumta Nirmala Convent School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {
+          "schoolName": "New English School New English School (Kannada Medium)",
+          "collegeName": "S.D.M (Shri Dharmasthala Manjunatheshwara) College Prabhath Nagar, Bangalore - Honnavar Hwy, Honnavar, Karnataka 581334 08387220293",
+          "hospitalName": "Dr. VKB Balkur Memorial Hospital",
+          "hospitalContact": "7CJX+272, Unnamed Road, Honnavar, Karnataka 581334 08387222326",
+          "policeStation": "Honavar Police Station",
+          "policeContact": "08387220248 National Highway 66, Panvel - Kochi - Kanyakumari Hwy, Honnavar, Karnataka 581334"
+        },
+        "communityLocal": {
+          "localNgo": "Honavar Foundation",
+          "ngoContactPerson": "Honnavar, Karnataka 581334",
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 36,
+      "day": 36,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 14.2792382,
+        "lng": 74.4465613,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Honnavar, Uttara Kannada (North Kannada), Honnavar, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 36,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Uttara Kannada (North Kannada)",
+          "taluka": "Honnavar",
+          "startPoint": "Kumta",
+          "endPoint": "Honnavar",
+          "km": 19.5,
+          "restPoint1": "Shri Lakshmi Narasimha Temple, Nagatheertha",
+          "restPoint2": "Udupi Deluxe Pure Veg",
+          "nightHalt": "Honavar Foundation",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 37,
+      "day": 37,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 14.1746437,
+        "lng": 74.493679,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Manki, Uttara Kannada (North Kannada), Honnavar, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 37,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Uttara Kannada (North Kannada)",
+          "taluka": "Honnavar",
+          "startPoint": "Honnavar",
+          "endPoint": "Manki",
+          "km": 14.2,
+          "restPoint1": "Hotel Rameshwaram",
+          "restPoint2": "Ideal Dhaba",
+          "nightHalt": "Karnataka Public School, Manki Goal International School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "NAKHUDA WELFARE ASSOCIATION SHIRURU",
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 38,
+      "day": 38,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 14.0356398,
+        "lng": 74.5360431,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Shirali, Uttara Kannada (North Kannada), Bhatkal, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 38,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Uttara Kannada (North Kannada)",
+          "taluka": "Bhatkal",
+          "startPoint": "Manki",
+          "endPoint": "Shirali",
+          "km": 18.8,
+          "restPoint1": "Nagappa Tea Stall",
+          "restPoint2": "Hotel Srinivasa",
+          "nightHalt": "Government Primary School Chitrapur Playground",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 39,
+      "day": 39,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 14.6453588,
+        "lng": 74.3319253,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Shiroor, Uttara Kannada, Ankola, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 39,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Uttara Kannada",
+          "taluka": "Ankola",
+          "startPoint": "Shirali",
+          "endPoint": "Shiroor",
+          "km": 17.2,
+          "restPoint1": "Hashim Bakery",
+          "restPoint2": "Hotel sahara",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 40,
+      "day": 40,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 13.8484002,
+        "lng": 74.6709969,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Navunda, Udupi, Byndoor, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 40,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Udupi",
+          "taluka": "Byndoor",
+          "startPoint": "Shiroor",
+          "endPoint": "Navunda",
+          "km": 18.7,
+          "restPoint1": "Hotel Ambika Vaibhav",
+          "restPoint2": "SRI MANIKANTA HOTEL ANANDA",
+          "nightHalt": "Shubhada Schools 07760089403",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 41,
+      "day": 41,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 13.6556308,
+        "lng": 74.7098634,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Tallur, Udupi, Kundapura, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 41,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Udupi",
+          "taluka": "Kundapura",
+          "startPoint": "Navunda",
+          "endPoint": "Tallur",
+          "km": 16.4,
+          "restPoint1": "Café Coffee Day",
+          "restPoint2": "Hotel Navyashri Grand",
+          "nightHalt": "Government Higher Primary School Thalloor",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "SHRI KRISHNA SOUHARDHA SAHAKARA N",
+          "ngoMobile": "8951916503",
+          "workerClusterType": "Heavy vehicle drivers, auto-rickshaw fleets, and loading/unloading cargo handlers (Hamali labor)"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 42,
+      "day": 42,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 13.4709313,
+        "lng": 74.8088737,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Shaligram, Brahmavara, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 42,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Udupi and Belagavi (Belgaum)",
+          "taluka": "Brahmavara",
+          "startPoint": "Tallur",
+          "endPoint": "Shaligram",
+          "km": 19.5,
+          "restPoint1": "Hotel Manasa",
+          "restPoint2": "HOTEL KARAVALI RESTAURANT",
+          "nightHalt": "SHRI KRISHNA SOUHARDHA SAHAKARA N Government Higher Primary School, Chithrapady",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "SAMPADA UDUPI",
+          "ngoMobile": "9448158852",
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 43,
+      "day": 43,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 13.3876323,
+        "lng": 74.7389702,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Santhekatte, Santhekatte, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 43,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Udupi and Mysore (Mysuru)",
+          "taluka": "Santhekatte",
+          "startPoint": "Shaligram",
+          "endPoint": "Santhekatte",
+          "km": 17.6,
+          "restPoint1": "Durga Grand Pure Veg Restaurent",
+          "restPoint2": "UDUPI LUNCH HOME - UPPOOR",
+          "nightHalt": "Mount Rosary English School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Women and Children Welfare Trust",
+          "workerClusterType": "Trade"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 44,
+      "day": 44,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 13.2306764,
+        "lng": 74.7484014,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Kapu, Udupi, Kapu (or Kaup), Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 44,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Udupi",
+          "taluka": "Kapu (or Kaup)",
+          "startPoint": "Santhekatte",
+          "endPoint": "Kapu",
+          "km": 20.4,
+          "restPoint1": "Hotel Sangama",
+          "restPoint2": "Nammura Mandara",
+          "nightHalt": "Vidyaniketan Public School Govt. Primary School kapu",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 45,
+      "day": 45,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 13.2306764,
+        "lng": 74.7484014,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Nadsal, Udupi, Kaup, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 45,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Udupi",
+          "taluka": "Kaup",
+          "startPoint": "Kapu",
+          "endPoint": "Nadsal",
+          "km": 13.6,
+          "restPoint1": "Café Coffee Day",
+          "restPoint2": "Vijaya Bhavan -Padubidri",
+          "nightHalt": "Ganapathi High School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Chiranthana Charitable Trust",
+          "ngoMobile": "9448121100",
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 46,
+      "day": 46,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 12.9916502,
+        "lng": 74.8004631,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Surathkal, Dakshina Kannada, Mangaluru, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 46,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Dakshina Kannada",
+          "taluka": "Mangaluru",
+          "startPoint": "Nadsal",
+          "endPoint": "Surathkal",
+          "km": 17,
+          "restPoint1": "Hotel Greeshma",
+          "restPoint2": "Red Rock's Bourn Bon Bakery & Cafe",
+          "nightHalt": "Vidyadayinee High School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Father Muller Charitable Trust",
+          "ngoMobile": "8242238000",
+          "workerClusterType": "Industry"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 47,
+      "day": 47,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 12.8897288,
+        "lng": 74.8501424,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Kadri, Dakshina Kannada, Mangaluru, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 47,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Dakshina Kannada",
+          "taluka": "Mangaluru",
+          "startPoint": "Surathkal",
+          "endPoint": "Kadri",
+          "km": 16.3,
+          "restPoint1": "Fast Food",
+          "restPoint2": "Nisarga Family Restaurant",
+          "nightHalt": "Netaji Government Higher Primary School, Kadri",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Services"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 48,
+      "day": 48,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 12.7652565,
+        "lng": 74.8710297,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Talapady, Dakshina Kannada, Ullal, Karnataka, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 48,
+          "date": "26-07-2026",
+          "state": "Karnataka",
+          "district": "Dakshina Kannada",
+          "taluka": "Ullal",
+          "startPoint": "Kadri",
+          "endPoint": "Talapady",
+          "km": 13.4,
+          "restPoint1": "Street walk",
+          "restPoint2": "HOTEL KARTHIK Family Restaurant",
+          "nightHalt": "Government High School Talapady, Mangalore",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 49,
+      "day": 49,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 12.6762495,
+        "lng": 74.9723398,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Bandiyod, Kasaragod, Manjeshwaram, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 49,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kasaragod",
+          "taluka": "Manjeshwaram",
+          "startPoint": "Talapady",
+          "endPoint": "Bandiyod",
+          "km": 17.4,
+          "restPoint1": "Eat story restaurant",
+          "restPoint2": "HUB RestoCafe & Park",
+          "nightHalt": "Shihab English Medium School 07411339767",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Modicare DP bandiyod 2nd floor, Paragon tower, Bandiyod, Mangalpady, Kerala 671321",
+          "ngoMobile": "9747952448",
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 50,
+      "day": 48,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 12.5394248,
+        "lng": 74.9637217,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Mogralputhur Mogral Puthur Panchayat Office 04994232891, Kasaragod, Kasaragod, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 48,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kasaragod",
+          "taluka": "Kasaragod",
+          "startPoint": "Bandiyod",
+          "endPoint": "Mogralputhur Mogral Puthur Panchayat Office 04994232891",
+          "km": 11.7,
+          "restPoint1": "Thamar Cafe n Dine",
+          "restPoint2": "SPICY EXPRESS",
+          "nightHalt": "Government Upper Primary School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 51,
+      "day": 49,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 12.395725,
+        "lng": 75.0371916,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Bekal, Kasaragod, Hosdurg, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 49,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kasaragod",
+          "taluka": "Hosdurg",
+          "startPoint": "Morgalputhur",
+          "endPoint": "Bekal",
+          "km": 18.4,
+          "restPoint1": "Feel Laban 09072099292",
+          "restPoint2": "UDUPI HOTEL 08089813937",
+          "nightHalt": "Govt Fisheries HSS Bekal School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Tourism"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 52,
+      "day": 50,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 12.2812128,
+        "lng": 75.1088121,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Aingoth, Kasaragod, Hosdurg, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 50,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kasaragod",
+          "taluka": "Hosdurg",
+          "startPoint": "Bekal",
+          "endPoint": "Aingoth",
+          "km": 18.9,
+          "restPoint1": "Ruchiram veg restaurant",
+          "restPoint2": "Kudumbasree Hotel Manikoth",
+          "nightHalt": "Jeevodhaya Special School Kanhangad 08590412962",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Agriculture"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 53,
+      "day": 51,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 12.1331107,
+        "lng": 75.2162347,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Karivellur, Kannur, Payyanur, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 51,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kannur",
+          "taluka": "Payyanur",
+          "startPoint": "Aingoth",
+          "endPoint": "Karivellur",
+          "km": 19,
+          "restPoint1": "Ratheesh Hotel",
+          "restPoint2": "Food Promall",
+          "nightHalt": "AVSGHSS Higher Secondary Block",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "T V MOHANAN CHIKILSA SAHAYA COMMITTEE",
+          "ngoMobile": "07907721566 Karivellur, Kerala 670521",
+          "workerClusterType": "Agriculture"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 54,
+      "day": 52,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 12.0688842,
+        "lng": 75.2954517,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Pariyaram, Kannur, Taliparamba, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 52,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kannur",
+          "taluka": "Taliparamba",
+          "startPoint": "Karivellur",
+          "endPoint": "Pariyaram",
+          "km": 18.1,
+          "restPoint1": "The Sharjah Palace 09562303040",
+          "restPoint2": "Kapichai Pilathara",
+          "nightHalt": "Government pharmacy college , Kannur Medical College 04972808137",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Healthcare"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 55,
+      "day": 53,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 11.9832175,
+        "lng": 75.3642611,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Kalliasseri, Kannur, Kannur, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 53,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kannur",
+          "taluka": "Kannur",
+          "startPoint": "Pariyaram",
+          "endPoint": "Kalliasseri",
+          "km": 19,
+          "restPoint1": "Kreem foods (Pvt ) Ltd, Kuppam Taliparamba Kannur 09946107091",
+          "restPoint2": "M R A Restaurant and Bakery 06235062350",
+          "nightHalt": "KPRGM Govt HSS Kalliasseri 04972782700",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Handloom"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 56,
+      "day": 54,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 11.8763836,
+        "lng": 75.3737973,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Kannur, Kannur, Kannur, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 54,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kannur",
+          "taluka": "Kannur",
+          "startPoint": "Kalliasseri",
+          "endPoint": "Kannur",
+          "km": 12.9,
+          "restPoint1": "Sagar Hotel",
+          "restPoint2": "Orchid Family Restaurant 04972776688",
+          "nightHalt": "GVHSS (Sports) Kannur(Municipal HSS Kannur) 04972700891",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Snehalayam Missionaries Of Charity Brothers 09188407368",
+          "ngoMobile": "9188407368",
+          "workerClusterType": "Textiles"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 57,
+      "day": 55,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 11.9172722,
+        "lng": 75.5447849,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Swamikunnu, Kannur, Thalassery, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 55,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kannur",
+          "taluka": "Thalassery",
+          "startPoint": "Kannur",
+          "endPoint": "Swamikunnu",
+          "km": 18.6,
+          "restPoint1": "Sheen Bakery 09446338811",
+          "restPoint2": "FRIED CLUB 09747483243",
+          "nightHalt": "JAYCEE SPECIAL SCHOOL 04902346813",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Snehakood -Tellichery social welfare trust",
+          "workerClusterType": "Agriculture"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 58,
+      "day": 56,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 11.7150123,
+        "lng": 75.5443374,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "New Mahe, Kannur, Thalassery, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 56,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kannur",
+          "taluka": "Thalassery",
+          "startPoint": "Swamikunnu",
+          "endPoint": "New Mahe",
+          "km": 8.7,
+          "restPoint1": "Pepper Palace Restaurant 09562327555",
+          "restPoint2": "Momo Box & Shake Verse 07902423777",
+          "nightHalt": "NEM public school 07034434093",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Manufacturing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 59,
+      "day": 57,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 11.9233608,
+        "lng": 75.4768869,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Koodali, Kannur, Thalassery, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 57,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kannur",
+          "taluka": "Thalassery",
+          "startPoint": "New Mahe",
+          "endPoint": "Koodali",
+          "km": 7.8,
+          "restPoint1": "Casa Canteen 08304025047",
+          "nightHalt": "koodali u p school 04972858805",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Agriculture"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 60,
+      "day": 58,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 11.593818,
+        "lng": 75.5872715,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Vadakara, Kozhikode, Vadakara, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 58,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kozhikode",
+          "taluka": "Vadakara",
+          "startPoint": "Koodali",
+          "endPoint": "Vadakara",
+          "km": 15.6,
+          "restPoint1": "Top Form Hotel 09747840966",
+          "restPoint2": "ALKA MANDI RESTAURANT VADAKARA",
+          "nightHalt": "Govt. Technical High School 04962523140",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "NIYAM Earth Initiatives Foundation Vadakara Educational Cooperative Society 04962523306",
+          "ngoContactPerson": "Vadakara Educational Cooperative Society 04962523306",
+          "workerClusterType": "Trade"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 61,
+      "day": 59,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 11.4454476,
+        "lng": 75.7376848,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Muchukunnu, Kozhikode, Koyilandy (Quilandy), Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 59,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kozhikode",
+          "taluka": "Koyilandy (Quilandy)",
+          "startPoint": "Vadakara",
+          "endPoint": "Muchukunnu",
+          "km": 20.4,
+          "restPoint1": "Hotel Annapoorna",
+          "restPoint2": "Hotel Sangamam 04962602786",
+          "nightHalt": "Muchukunnu U P School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Kaniv - Educational & Charity Foundation",
+          "workerClusterType": "Agriculture"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 62,
+      "day": 60,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 11.4454476,
+        "lng": 75.7376848,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Vengalam, Kozhikode, Koyilandy (Quilandy), Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 60,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kozhikode",
+          "taluka": "Koyilandy (Quilandy)",
+          "startPoint": "Muchukunnu",
+          "endPoint": "Vengalam",
+          "km": 13.8,
+          "restPoint1": "Vandithaavalam Restaurant",
+          "restPoint2": "Aradhana Fresh Bakery 09048232196",
+          "nightHalt": "MSS PUBLIC SCHOOL VENGALAM 04962634441",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 63,
+      "day": 61,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 11.2450558,
+        "lng": 75.7754716,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Pantheeramkavu, Kozhikode, Kozhikode, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 61,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kozhikode",
+          "taluka": "Kozhikode",
+          "startPoint": "Vengalam",
+          "endPoint": "Pantheeramkavu",
+          "km": 21.3,
+          "restPoint1": "Orma Nadan",
+          "restPoint2": "Kozhikoden Kitchen",
+          "nightHalt": "Pantheerankave HSS A U P S PANTHEERANKAVE Saraswathi Vidya Nikethan School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Construction"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 64,
+      "day": 62,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 11.0422281,
+        "lng": 75.9279305,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Veelimuku, Malappuram, Tirurangadi, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 62,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Malappuram",
+          "taluka": "Tirurangadi",
+          "startPoint": "Pantheeramkavu",
+          "endPoint": "Veelimuku",
+          "km": 18.7,
+          "restPoint1": "Moms thattukada",
+          "restPoint2": "Dilli Durbar Restaurant & Bakery 09207666927",
+          "nightHalt": "Crescent Boarding Madrasa Velimukku South 04942478013",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Construction"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 65,
+      "day": 63,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 10.9954824,
+        "lng": 75.9823899,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Edarikode, Malappuram, Tirurangadi, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 63,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Malappuram",
+          "taluka": "Tirurangadi",
+          "startPoint": "Veelimuku",
+          "endPoint": "Edarikode",
+          "km": 15.7,
+          "restPoint1": "Gujarathi Dhaba 09895260920",
+          "restPoint2": "THE PARK THATUKADA. Thadoori Chai",
+          "nightHalt": "Journey Born Academy",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Root Foundation",
+          "workerClusterType": "Textiles"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 66,
+      "day": 64,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 10.8878197,
+        "lng": 76.0732252,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Valanchery, Malappuram, Tirur, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 64,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Malappuram",
+          "taluka": "Tirur",
+          "startPoint": "Edarikode",
+          "endPoint": "Valanchery",
+          "km": 19.2,
+          "restPoint1": "SR Restaurant 08714730300",
+          "restPoint2": "Hotel Aswathy 09995704422",
+          "nightHalt": "VARA FINE ARTS COLLEGE 09747623281",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Compassion Foundation",
+          "workerClusterType": "Trade"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 67,
+      "day": 65,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 10.7533862,
+        "lng": 76.0328732,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Alamcode (Alamkod), Malappuram, Ponnani, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 65,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Malappuram",
+          "taluka": "Ponnani",
+          "startPoint": "Valanchery",
+          "endPoint": "Alamcode (Alamkod)",
+          "km": 22.1,
+          "restPoint1": "Royal City - Multi Cuisine Restaurant 09048251525",
+          "restPoint2": "Honey Bakes Minimart 09400364642",
+          "nightHalt": "Govt. VHSS Alamcode, Attingal",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Agriculture"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 68,
+      "day": 66,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 10.6982333,
+        "lng": 75.9858634,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Perumbadappu, Malappuram, Ponnani, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 66,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Malappuram",
+          "taluka": "Ponnani",
+          "startPoint": "Alamcode",
+          "endPoint": "Perumbadappu",
+          "km": 9.9,
+          "restPoint1": "CM Family Restaurant 08943626626",
+          "restPoint2": "Kitta's Hotel 09496906540",
+          "nightHalt": "KMM English School 04942670628",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Perumbadappu Rural Co-operative Society Ltd",
+          "workerClusterType": "Agriculture"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 69,
+      "day": 67,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 10.6364105,
+        "lng": 75.9880014,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Edakkazhiyur, Thrissur, Chavakkad, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 67,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Thrissur",
+          "taluka": "Chavakkad",
+          "startPoint": "Perumbadappu",
+          "endPoint": "Edakkazhiyur",
+          "km": 11.7,
+          "restPoint1": "Alfa Bakery 04872542296",
+          "restPoint2": "Red Chilli Cafeteria 09567357780",
+          "nightHalt": "Seethi Sahib Memorial Vocational Higher Secondary School 04872615881",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 70,
+      "day": 68,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 10.5167217,
+        "lng": 76.051316,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Engandiyoor, Thrissur, Chavakkad, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 68,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Thrissur",
+          "taluka": "Chavakkad",
+          "startPoint": "Edakkazhiyur",
+          "endPoint": "Engandiyoor",
+          "km": 16.2,
+          "restPoint1": "T&T CHAVAKKAD 09946800213",
+          "restPoint2": "Zestano cafe 09747751741",
+          "nightHalt": "National Higher Secondary School 04872292323",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 71,
+      "day": 69,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 10.5442941,
+        "lng": 76.2130518,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Chenthrapini, Thrissur, Kodungallur, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 69,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Thrissur",
+          "taluka": "Kodungallur",
+          "startPoint": "Engandiyoor",
+          "endPoint": "Chenthrapini",
+          "km": 18.4,
+          "restPoint1": "STEAK N GRILL HOUSE 07558004400",
+          "restPoint2": "Food Village Restaurant 09947991188",
+          "nightHalt": "S.N Vidya Bhavan Senior Secondary School 04802837554",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 72,
+      "day": 70,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 10.1800202,
+        "lng": 76.1629476,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Azhikode, Thrissur, Kodungallur, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 70,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Thrissur",
+          "taluka": "Kodungallur",
+          "startPoint": "Chenthrapini",
+          "endPoint": "Azhikode",
+          "km": 19.8,
+          "restPoint1": "Haritha Ruchi Nadan Bhakshanashala",
+          "restPoint2": "Fine Kitchen 09539105749",
+          "nightHalt": "Seethi Sahib Memmorial High School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {
+          "schoolName": "Wisdom Academy Azhikode 09846784759"
+        },
+        "communityLocal": {
+          "localNgo": "YUVA AZHICODE",
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 73,
+      "day": 71,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 10.078103,
+        "lng": 76.2059731,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Njarackal, Ernakulam, Vypin, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 71,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Ernakulam",
+          "taluka": "Vypin",
+          "startPoint": "Azhikode",
+          "endPoint": "Njarackal",
+          "km": 19.6,
+          "restPoint1": "Amul Franchisee Parlour - Cherai Beach Gateway Turf 08921843341",
+          "restPoint2": "Lahab Restaurant 09946994938",
+          "nightHalt": "Little Flower High School 04842493892",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "NJARAKKAL TOWN MERCHANTS SOCIETY",
+          "ngoMobile": "8281673096",
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 74,
+      "day": 72,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 9.924265,
+        "lng": 76.2552487,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Mundamveli, Ernakulam, Kochi, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 72,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Ernakulam",
+          "taluka": "Kochi",
+          "startPoint": "Njarackal",
+          "endPoint": "Mundamveli",
+          "km": 15,
+          "restPoint1": "Kottaram Hotel 04842502601",
+          "restPoint2": "Hotel Annapoorna 09947322883",
+          "nightHalt": "Santa Maria English Medium School kazhuthumuttu 04842234364",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Karunya Sangha Vedi",
+          "ngoMobile": "09446000205",
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 75,
+      "day": 73,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 9.6709848,
+        "lng": 76.3327246,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Pallithode, Alappuzha, Cherthala, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 73,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Alappuzha",
+          "taluka": "Cherthala",
+          "startPoint": "Mundamveli",
+          "endPoint": "Pallithode",
+          "km": 17.9,
+          "restPoint1": "Heritage Restaurant 08086436356",
+          "restPoint2": "Joan's kitchen Kochi 08921489850",
+          "nightHalt": "St. Sebastian's High School",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 76,
+      "day": 74,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 9.7054522,
+        "lng": 76.3027017,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Kadakkarappally, Alappuzha, Cherthala, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 74,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Alappuzha",
+          "taluka": "Cherthala",
+          "startPoint": "Pallithode",
+          "endPoint": "Kadakkarappally",
+          "km": 11.8,
+          "restPoint1": "KadalTheeram Seafood Restaurant 09778706989",
+          "restPoint2": "BB Bakery 07356005272",
+          "nightHalt": "Govt UP School Kadakkarappally West Kottaram, Dharma Sastha Temple, Kottaram Temple Rd, Kadakkarappally, Kerala 688529",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {
+          "gramPanchayatName": "Kadakkarappally Grama Panchayat Office",
+          "panchayatAddress": "Kadakkarappally Rd, Kadakkarappally, Kerala 688529"
+        },
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Coir"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 77,
+      "day": 75,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 10.3774647,
+        "lng": 76.1658406,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Kattoor, Alappuzha, Thrissur, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 75,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Alappuzha",
+          "taluka": "Thrissur",
+          "startPoint": "Kadakkarappally",
+          "endPoint": "Kattoor",
+          "km": 15.6,
+          "restPoint1": "BASTIN JIKKY 09048519621 ALAPPUZHA ARUTHNKAL ITC JUNCTION HOTEL, near ITC Junction, Arthunkal, Kerala 688530",
+          "restPoint2": "Cafe Amor Dei Janakshemam, Mararikkulam North, Mararikulam, Kerala 688523",
+          "nightHalt": "Holy Family Visitation Public School, Kattoor 04772249882 Kattoor, Alappuzha, Kerala 688522",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Coir"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 78,
+      "day": 76,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 9.4468147,
+        "lng": 76.3289652,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Punnapra, Alappuzha, Ambalappuzha, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 76,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Alappuzha",
+          "taluka": "Ambalappuzha",
+          "startPoint": "Kattoor",
+          "endPoint": "Punnapra",
+          "km": 15,
+          "restPoint1": "Chayakkada Kanjiramchira, Alappuzha, Kerala 688007",
+          "restPoint2": "Razi Arabia 09807040409 Kalarcode, Eravukadu, Alappuzha, Kerala 688002",
+          "nightHalt": "Mar Gregorios College of Arts and Science 09447051585 Punnapra, Alappuzha, Kerala 688004",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Santhi Bhavan Sarvodaya | Charitable Trust in Alappuzha Punnapra, Alappuzha, Kerala 688004",
+          "ngoMobile": "04772287322",
+          "workerClusterType": "Coir"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 79,
+      "day": 77,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 9.2586139,
+        "lng": 76.4109943,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Thrikkunnapuzha, Alappuzha, Karthikappally, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 77,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Alappuzha",
+          "taluka": "Karthikappally",
+          "startPoint": "Punnapra",
+          "endPoint": "Thrikkunnapuzha",
+          "km": 19.1,
+          "restPoint1": "AL Bake Bakery & Fast Food 09645090010 Komana, Ambalapuzha, Kerala 688561",
+          "restPoint2": "Cafe GRILLD - Shawarma | Al-Faham | Mandhi | Biriyani | Chinease | Shakes 07356893940 near Ottappana Bust stop, Thottappally, Purakkad, Kerala 688561",
+          "nightHalt": "Mahakavi Kumaran Asan Memorial Higher Secondary School 04772297006 Thottappally-Thrikkunnapuzha Rd, Pallana, Thrikkunnapuzha, Kerala 690515",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 80,
+      "day": 78,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 9.1751361,
+        "lng": 76.469723,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Kandalloor, Alappuzha, Karthikappally, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 78,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Alappuzha",
+          "taluka": "Karthikappally",
+          "startPoint": "Thrikkunnapuzha",
+          "endPoint": "Kandalloor",
+          "km": 18.2,
+          "restPoint1": "TURKISH BBQ & Restaurant. 09061024163 Thottappally-Thrikkunnapuzha Rd, Panoor, Thrikkunnapuzha, Kerala 690515",
+          "restPoint2": "Kerala Bakers and Mobile Communications 09744515665 Mangalam PO,Arattupuzha, Thrikkunnapuzha, via, Haripad, Kerala 690515",
+          "nightHalt": "Janasakthi Public School, Kayamkulam 04792432959 Kareelakulangara Pearthu Road, Kareelakulangara, Kandalloor, Kerala 690535",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Coir"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 81,
+      "day": 79,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 9.0456327,
+        "lng": 76.5257999,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Ayanivelikulangara, Kollam, Karunagappally, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 79,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kollam",
+          "taluka": "Karunagappally",
+          "startPoint": "Kandalloor",
+          "endPoint": "Ayanivelikulangara",
+          "km": 20.4,
+          "restPoint1": "BEACH BEE Resto Cafe Valiyazheekkal Road, Valiazheekal, Kerala 690535",
+          "restPoint2": "Namo Bakkala 09447616591 Sugunannda Vilasom Karayogam Building, Parayakadavu,Amrithapuri po, Karunagappally, Kollam _, Kerala 690546",
+          "nightHalt": "S N Central School 04762626233 Alumkadavu-Karunagappally Road, Karunagappalli, Kollam, Kerala 690573",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Pannisseril Maruthoorkulangara Rd, South, Alumkadavu, Ayanivelikulangara, Kerala 690573",
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 82,
+      "day": 80,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 8.929425,
+        "lng": 76.5487542,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Sakthikulangara, Kollam, Kollam, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 80,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kollam",
+          "taluka": "Kollam",
+          "startPoint": "Ayanivelikulangara",
+          "endPoint": "Sakthikulangara",
+          "km": 17.5,
+          "restPoint1": "YEMANI KUZHIMANDHI Nallezhuthu Junction - IRE Rd, Chavara, Kerala 691583",
+          "restPoint2": "Achani Bakers & Restaurant - Sakthikulangara 08078544549 Achani, Cynosure Building, Mariyalayam Jn, Sakthikulangara, Kollam, Kerala 691581",
+          "nightHalt": "Govt UPS Kavanad 04742770067 Sakthikulangara, Kollam, Kerala 691003",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 83,
+      "day": 81,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 8.8772736,
+        "lng": 76.613366,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Vadakkevila, Kollam, Kollam, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 81,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Kollam",
+          "taluka": "Kollam",
+          "startPoint": "Sakthikulangara",
+          "endPoint": "Vadakkevila",
+          "km": 12,
+          "restPoint1": "Crown Bakery 08078000046 Lekshminada, Lakshmi Nada Rd, Kerala 691013",
+          "restPoint2": "Salala Family Restaurant 09947493163 Polayathodu, Kollam, Kerala 691021",
+          "nightHalt": "Anganwadi number 81 Vadakkevila, Kollam, Kerala 691010",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Captains Social Foundation Aikya Nagar-175, PO, Vadakkevila, Kollam, Kerala 691010",
+          "ngoMobile": "09496170125",
+          "workerClusterType": "Construction"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 84,
+      "day": 82,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 8.7577567,
+        "lng": 76.7055378,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Edava, Thiruvananthapuram, Varkala, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 82,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Thiruvananthapuram",
+          "taluka": "Varkala",
+          "startPoint": "Vadakkevila",
+          "endPoint": "Edava",
+          "km": 18.6,
+          "restPoint1": "A.N Hideout Cafe & Restaurant Hideout Cafe & Restaurant, A.N, Thanni, Kerala 691303",
+          "restPoint2": "Kappil Floating Restaurant 09633117724 Kappil, Edava, Kerala 691319",
+          "nightHalt": "Government Muslim Upper Primary School Varkala Edava Kappil Rd, Vettakada, Edava, Kerala 695311",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 85,
+      "day": 83,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 8.6921033,
+        "lng": 76.7921053,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Keezhattingal, Thiruvananthapuram, Chirayinkeezhu, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 83,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Thiruvananthapuram",
+          "taluka": "Chirayinkeezhu",
+          "startPoint": "Edava",
+          "endPoint": "Keezhattingal",
+          "km": 16,
+          "restPoint1": "Vrindhavanam Restaurant Puthenchantha, Varkala, Kerala 695141",
+          "restPoint2": "Bakers Corner 08304867174 Kavalayoor, Kerala 695144",
+          "nightHalt": "Mother India International Residential Public School 07736632426 Keezhattingal, PO, Kadakkavoor, Kerala 695306",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {
+          "gramPanchayatName": "Kadakkavoor Panchayat Office",
+          "panchayatAddress": "Alamcode Kadakkavoor Anjengo Road, Kadakkavoor, Kerala - 695306 Office Phone: 0470-2656632 Official Mobile / Helpline: 9496040734 Official Email: kdkvrgp@gmail.com"
+        },
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Melattingal Devi Vilasam NSS Karayogam 3087/74 melattingal, Keezhattingal, Kerala 695102",
+          "workerClusterType": "Construction"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 86,
+      "day": 84,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 8.5864231,
+        "lng": 76.8331845,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Kadinamkulam, Thiruvananthapuram, Thiruvananthapuram, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 84,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Thiruvananthapuram",
+          "taluka": "Thiruvananthapuram",
+          "startPoint": "Keezhattingal",
+          "endPoint": "Kadinamkulam",
+          "km": 15.9,
+          "restPoint1": "Adithya Bakery and Fast Food 09946036608 Kadakkavoor, Kerala 695306",
+          "restPoint2": "Swad Family Restaurant Veli - Perumathura Rd, Perumathura, Kerala 695303",
+          "nightHalt": "S.K.V L.P.S School, Kadinamkulam Puthucurichy, Kadinamkulam, Kerala 695303",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {
+          "gramPanchayatName": "Kadinamkulam Grama Panchayat",
+          "panchayatAddress": "Panchayat Office Phone: 0471-2750249 Panchayat Mobile: 9496040670"
+        },
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 87,
+      "day": 85,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 8.5780609,
+        "lng": 76.8495271,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Puthenthope, Thiruvananthapuram, Thiruvananthapuram, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 85,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Thiruvananthapuram",
+          "taluka": "Thiruvananthapuram",
+          "startPoint": "Kadinamkulam",
+          "endPoint": "Puthenthope",
+          "km": 4,
+          "nightHalt": "GLPS PUTHENTHOPE Puthenthope, Veli - Perumathura Rd, Thiruvananthapuram, Kerala 695586",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Fishing"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 88,
+      "day": 86,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 8.6055412,
+        "lng": 76.9134876,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Ayiroopara, Thiruvananthapuram, Thiruvananthapuram, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 86,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Thiruvananthapuram",
+          "taluka": "Thiruvananthapuram",
+          "startPoint": "Puthenthope",
+          "endPoint": "Ayiroopara",
+          "km": 12.1,
+          "restPoint1": "Idaneram Restaurant Sainik School, P O, Vetturoad signal Rd, Vetturoad, Kazhakkoottam, Thiruvananthapuram, Kerala 695585",
+          "restPoint2": "Chaaya Vanji 08891153452 Kattaikonam, Thiruvananthapuram, Kerala 695584",
+          "nightHalt": "Government Higher Secondary School -Ayirooppara 04712419645 Ayiroopara, Thiruvananthapuram, Kerala 695584",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Construction"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 89,
+      "day": 87,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 8.5812757,
+        "lng": 77.0234007,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Aruvikkara, Thiruvananthapuram, Nedumangad, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 87,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Thiruvananthapuram",
+          "taluka": "Nedumangad",
+          "startPoint": "Ayiroopara",
+          "endPoint": "Aruvikkara",
+          "km": 16.3,
+          "restPoint1": "Arunima Restaurant 04722586716 Arunima Restaurant, junction, Prasanthnagar, Vattappara, Kerala 695028",
+          "restPoint2": "VENCODE JUNCTION Venkode, Kerala 695028",
+          "nightHalt": "Govt.U P School,Vattakulam Keltron-Aruvikkara Rd, Aruvikkara, Kerala 695564",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Asrayam Charitable Society Parakkonam, Aruvikkara, Kerala 695013",
+          "ngoMobile": "8590357178",
+          "workerClusterType": "Construction"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 90,
+      "day": 88,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 8.460619,
+        "lng": 77.1140241,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Keezharoor, Thiruvananthapuram, Kattakkada, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 88,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Thiruvananthapuram",
+          "taluka": "Kattakkada",
+          "startPoint": "Aruvikkara",
+          "endPoint": "Keezharoor",
+          "km": 22.3,
+          "restPoint1": "NAAS HOTEL URIACODE JUNCTION 08547202492 H328+9M8, Uriyacode Junction, Veeranakavu, Kerala 695543",
+          "restPoint2": "Kudaram Restaurant And Catering Service F4R5+8GF, Unnamed Road, Kattakkada, Kerala 695572",
+          "nightHalt": "Government Higher Secondary School Keezharoor 04712275826 Keezharoor, Chempoor Road, Keezharoor, Kerala 695124",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Maanusham Charitable Organisation Keezharoor Naveen Reg No: TVM/TC/672/2019, Kerala 695124",
+          "ngoMobile": "9895399149",
+          "workerClusterType": "Construction"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 91,
+      "day": 89,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 8.3711453,
+        "lng": 77.0236479,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Kottukal, Thiruvananthapuram, Neyyattinkara, Kerala, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 89,
+          "date": "26-07-2026",
+          "state": "Kerala",
+          "district": "Thiruvananthapuram",
+          "taluka": "Neyyattinkara",
+          "startPoint": "Keezharoor",
+          "endPoint": "Kottukal",
+          "km": 20.4,
+          "restPoint1": "Sastha Tea Shop A day before's Beef 08136996443 Neyyattinkara - Mambazhakara - Perumkadavila Rd, Maranalloor, Kerala 695126",
+          "restPoint2": "Popys Restaurant Kodangavila, Thoppuvila, Jn, Neyyattinkara, Kerala 695123",
+          "nightHalt": "Govt LPS Kottukal, Thiruvananthapuram School Rd, Punnakulam, Vizhinjam, Kottukal, Kerala 695501",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "localNgo": "Santhigram - Wellness Centre Santhigram, Swaraj Bhavan Chappath, Poovar - Vizhinjam Rd, Kottukal, Kerala 695526",
+          "ngoMobile": "04716452511",
+          "workerClusterType": "Construction, Fishing (coastal areas), Agriculture, Service Sector, Skilled Trades (electricians, plumbers, carpenters)"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 92,
+      "day": 90,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 8.3118748,
+        "lng": 77.127557,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Choozhal, Kanniyakumari, Vilavancode / Munchirai, Tamil Nadu, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 90,
+          "date": "26-07-2026",
+          "state": "Tamil Nadu",
+          "district": "Kanniyakumari",
+          "taluka": "Vilavancode / Munchirai",
+          "startPoint": "Kottukal",
+          "endPoint": "Choozhal",
+          "km": 18.2,
+          "restPoint1": "Lianz supermart 08075818947 83Q4+VWP, Paraniyam Rd, Vazhimukku, Karumkulam, Kerala 695526",
+          "restPoint2": "DOLPHIN FAST FOOD 08508922349 DOLPHIN FAST FOOD, Uchakkada, Karode, Kerala 695506",
+          "nightHalt": "Little Flower Central School (CBSE) International Standard Pushpagiri,Choozhal 07598324056 Adaikkakuzhi, Tamil Nadu 629160",
+          "routeStatus": "Pending"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {
+          "workerClusterType": "Construction"
+        },
+        "prMedia": {},
+        "logistics": {}
+      }
+    },
+    {
+      "id": 93,
+      "day": 91,
+      "date": "26-07-2026",
+      "location": {
+        "lat": 8.3118808,
+        "lng": 77.1269989,
+        "geocoded": true,
+        "geocoder": "photon",
+        "query": "Choozhal, Tamil Nadu, India"
+      },
+      "groups": {
+        "locationDetails": {
+          "day": 91,
+          "date": "26-07-2026",
+          "state": "Tamil Nadu",
+          "startPoint": "Choozhal"
+        },
+        "governmentAdmin": {},
+        "facilitiesSupport": {},
+        "communityLocal": {},
+        "prMedia": {},
+        "logistics": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "walk-for-dignity-gis",
+  "private": true,
+  "version": "1.0.0",
+  "description": "All India Trip - interactive GIS map (1095-stop scale, highway-strict routing)",
+  "scripts": {
+    "extract:data": "python scripts/extract_data.py --input WalkforDignity.xlsx --geocode --geocoder photon",
+    "extract:data:offline": "python scripts/extract_data.py --input WalkforDignity.xlsx",
+    "seed": "npm --prefix server run seed",
+    "install:all": "npm install && npm --prefix client install && npm --prefix server install",
+    "dev": "concurrently -k -n API,WEB -c yellow,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

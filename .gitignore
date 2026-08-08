@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+*.log
+scripts/geocode_cache.json
+client/public/data/points.json
+client/public/data/points.geojson
+server/data/
+.DS_Store
